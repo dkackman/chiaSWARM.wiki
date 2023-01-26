@@ -1,7 +1,5 @@
 Welcome to the chiaSWARM wiki!
 
-# FAQ
-
 ## Are workers compensated for their contribution?
 
 Soon(TM)
