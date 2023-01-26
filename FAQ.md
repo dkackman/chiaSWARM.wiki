@@ -12,3 +12,19 @@ In a normalized unit of AI work, let's call it a _point_. A point is a measure o
 
 In XCH - soon(TM)
 
+# What's XCH?
+
+The next iteration of Bitcoin but at a fraction of the energy cost and way more utility. Learn more at [their website](https://www.chia.net/).
+
+# Are you affiliated with Chia?
+
+No. Just fanboys.
+
+## How do I become the SWARM?
+
+If you have a NVIDIA GPU, 3060 or better, request access, [install](https://github.com/dkackman/chiaSWARM/wiki/Worker-Installation) and go.
+
+## But I have an AMD GPU. Can I play too?
+
+Sadly no. Unless you can figure out how to get [pytorch](https://pytorch.org/) to run easily on your GPU it's NVIDIA or nothing.
+
