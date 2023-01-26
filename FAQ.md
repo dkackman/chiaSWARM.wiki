@@ -26,5 +26,5 @@ If you have a NVIDIA GPU, 3060 or better, [request an access token](mailto:admin
 
 ## But I have an AMD GPU. Can I play too?
 
-Sadly no. Unless you can figure out how to get [pytorch](https://pytorch.org/) to run easily on your GPU it's NVIDIA or nothing.
+Sadly no. Unless you can figure out how to get [pytorch](https://pytorch.org/) to run easily on your GPU, it's NVIDIA or nothing. We've tried and haven't figured it out yet.
 
