@@ -22,7 +22,7 @@ No. Just fanboys.
 
 ## How do I become the SWARM?
 
-If you have a NVIDIA GPU, 3060 or better, request access, [install](https://github.com/dkackman/chiaSWARM/wiki/Worker-Installation) and go.
+If you have a NVIDIA GPU, 3060 or better, [request an access token via email](mailto:admin@chiaswarm.ai), [install](https://github.com/dkackman/chiaSWARM/wiki/Worker-Installation) and go.
 
 ## But I have an AMD GPU. Can I play too?
 
