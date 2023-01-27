@@ -1,0 +1,60 @@
+## Becoming the SWARM
+
+In order to be a swarm node, you need a [CUDA](https://nvidia.custhelp.com/app/answers/detail/a_id/2132/~/what-is-cuda%3F) capable NVIDIA GPU; 30XX or better recommended.
+
+```bash
+git clone https://github.com/dkackman/chiaSWARM.git
+cd chiaSWARM
+```
+
+From the repo root run `sh install.sh` on Linux or `install.ps1` on Windows. These scripts will create a virtual environment and install the swarm to it.
+
+It will ask for `sudo` privileges in order to get and install the correct python and dependencies.
+
+### Linux
+
+```bash
+sh install.sh
+. ./activate
+python -m swarm.initialize # only needed once
+python -m swarm.worker
+```
+
+### Windows
+
+If, when running the powershell script you see an erro about not being able to run scripts, you will need to enable powershell script execution with an [execution policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.3).
+
+```powershell
+# this part needs to be run as an adminstrator
+Set-ExecutionPolicy Unrestricted
+```
+
+```powershell
+.\install.ps1
+venv\Scripts\activate
+python -m swarm.initialize # only needed once
+python -m swarm.worker
+```
+
+The `swarm.initialize` command will ask for your swarm access token and the swarm uri. The current swarm uri is <https://chiaswarm.ai>. It will also download all of the needed machine learning models which will take quite some time. It only needs to be run once.
+
+## Docker
+
+The docker image needs a bind mount for the huggingface model cache. Set `src` in the example below as appropriate to `/home/USER_NAME/.cache/huggingface` or `C:\Users\USER_NAME\.cache\huggingface`.
+
+```bash
+docker pull dkackman/chiaswarm
+
+# only needs to be run once. files will be cached on the host
+docker run \
+    --mount "src=/home/YOUR_USERNAME/.cache/huggingface,target=/root/.cache/huggingface/" \
+    dkackman/chiaswarm \
+    python -m swarm.initialize --silent
+
+# starts the swarm worker 
+docker run \
+    --mount "src=/home/YOUR_USERNAME/.cache/huggingface,target=/root/.cache/huggingface/" \
+    --gpus all \
+    --env SDAAS_TOKEN=YOUR TOKEN \
+    dkackman/chiaswarm
+```
