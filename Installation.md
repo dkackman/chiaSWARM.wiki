@@ -1,4 +1,4 @@
-## Becoming the SWARM
+# Becoming the SWARM
 
 In order to be a swarm node, you need a [CUDA](https://nvidia.custhelp.com/app/answers/detail/a_id/2132/~/what-is-cuda%3F) capable NVIDIA GPU; 30XX or better recommended.
 
@@ -11,7 +11,7 @@ From the repo root run `sh install.sh` on Linux or `install.ps1` on Windows. The
 
 It will ask for `sudo` privileges in order to get and install the correct python and dependencies.
 
-### Linux
+## Linux
 
 ```bash
 sh install.sh
@@ -20,7 +20,7 @@ python -m swarm.initialize # only needed once
 python -m swarm.worker
 ```
 
-### Windows
+## Windows
 
 If, when running the powershell script you see an erro about not being able to run scripts, you will need to enable powershell script execution with an [execution policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.3).
 
