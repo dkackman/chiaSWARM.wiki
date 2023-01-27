@@ -40,7 +40,7 @@ The `swarm.initialize` command will ask for your swarm access token and the swar
 
 ## Docker
 
-The docker image needs a bind mount for the huggingface model cache. Set `src` in the example below as appropriate to `/home/USER_NAME/.cache/huggingface` or `C:\Users\USER_NAME\.cache\huggingface`.
+The docker image needs a bind mount for the huggingface model cache. Set `src` in the example below as appropriate to `/home/USER_NAME/.cache/huggingface`, `C:\Users\USER_NAME\.cache\huggingface` or some other location on the host system.
 
 ```bash
 docker pull dkackman/chiaswarm
