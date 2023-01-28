@@ -13,7 +13,12 @@ It will ask for `sudo` privileges in order to get and install the correct python
 
 ## Updating
 
-Updating and new installations are the same. For updates, just make sure that you are not in the virtual environment by executing `deactivate` before running the install script.
+Updating and new installations are the same. For updates, just make sure that you are not in the virtual environment by executing  before running the install script.
+
+```bash
+deactivate # if you are in the virtual environment
+git pull
+```
 
 ## Linux
 
