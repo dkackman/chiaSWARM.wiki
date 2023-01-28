@@ -12,13 +12,14 @@ From the repo root run `sh install.sh` on Linux or `install.ps1` on Windows. The
 It will ask for `sudo` privileges in order to get and install the correct python and dependencies.
 
 ## Updating
-
-Updating and new installations are the same. For updates, just make sure that you are not in the virtual environment by executing  before running the install script.
+For updates, just make sure that you are not in the virtual environment by executing before running the install script.
 
 ```bash
 deactivate # if you are in the virtual environment
 git pull
 ```
+
+After that updating and new installations follow these steps.
 
 ## Linux
 
