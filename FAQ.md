@@ -28,3 +28,7 @@ If you have a NVIDIA GPU, 3060 or better, [request an access token](mailto:admin
 
 Sadly no. Unless you can figure out how to get [pytorch](https://pytorch.org/) to run easily on your GPU, it's NVIDIA or nothing. We've tried and haven't figured it out yet.
 
+## What models do you support?
+
+All of the ones listed on the [swarm about page](https://chiaswarm.ai/about), and more all the time.
+
