@@ -2,7 +2,7 @@ Welcome to the chiaSWARM wiki!
 
 ## Are workers compensated for their contribution?
 
-Soon(TM)
+Yes. In Chia, the next generation cryptocurrency.
 
 ## How is contribution measured?
 
@@ -10,7 +10,7 @@ In a normalized unit of AI work, let's call it a _point_. A point is a measure o
 
 ## How are workers compensated?
 
-In XCH - soon(TM)
+In XCH. Currently every _point_ is paid out as 1 mojo. 
 
 ## What's XCH?
 
