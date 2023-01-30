@@ -19,7 +19,7 @@ deactivate # if you are in the virtual environment
 git pull
 ```
 
-After that updating and new installations follow these steps.
+After that, updating and new installations follow the same steps.
 
 ## Linux
 
