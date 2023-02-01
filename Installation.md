@@ -19,7 +19,7 @@ deactivate # if you are in the virtual environment
 git pull
 ```
 
-After that, updating and new installations follow the same steps.
+After that, updating and new installations follow the same steps. The `initialize` command will download all of the AI model files, which is 10's of gigabytes. 
 
 ## Linux
 
