@@ -20,6 +20,12 @@ The next iteration of Bitcoin but at a fraction of the energy cost and way more 
 
 No. Just fanboys.
 
+## How does the swarm make XCH to pay the workers?
+
+1) The sale of [seedsnapp](https://twitter.com/seedsnapp) NFTs.
+2) A user that runs a worker, self funds their own creations. So if you create an image that cost 200 points, and your worker earned 500 points, that 200 is deducted from the worker earnings.
+3) A pay for what you think its worth model for using the web ui. We realize that there are a lot of options in this space right now. Our aim is to make AI accessible. XCH payments are accepted at `xch177k99g3uua3zrq44uwdj35gnlncst589rf2hnuxwz79vzgy8kzwqgr4hdq`.
+
 ## How do I become the SWARM?
 
 If you have a NVIDIA GPU, 3060 or better, [request an access token](mailto:admin@chiaswarm.ai) via email, [install](https://github.com/dkackman/chiaSWARM/wiki/Worker-Installation) and go.
