@@ -24,7 +24,8 @@ No. Just fanboys.
 
 1) The sale of [seedsnapp](https://twitter.com/seedsnapp) NFTs.
 2) Users that run their own worker, self funds their own creations. So if you create an image that cost 200 points, and your worker earned 500 points, that 200 is deducted from the worker earnings.
-3) A pay for what you think its worth model for using the web ui. We realize that there are a lot of options in this space right now. Our aim is to make AI accessible. XCH payments are accepted at `xch177k99g3uua3zrq44uwdj35gnlncst589rf2hnuxwz79vzgy8kzwqgr4hdq`.
+3) For casual use there is a _pay for what you think its worth_ model. We realize that there are a lot of options in this space right now. Our aim is to make AI accessible. XCH payments are accepted at `xch177k99g3uua3zrq44uwdj35gnlncst589rf2hnuxwz79vzgy8kzwqgr4hdq`.
+4) For heavy use or API access, [contact us](mailto:admin@chiaswarm.ai).
 
 ## How do I become the SWARM?
 
