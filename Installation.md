@@ -1,6 +1,6 @@
 # Becoming the SWARM
 
-In order to be a swarm node, you need a [CUDA](https://nvidia.custhelp.com/app/answers/detail/a_id/2132/~/what-is-cuda%3F) capable NVIDIA GPU; 30XX or better recommended.
+In order to be a swarm node, you need a [CUDA](https://nvidia.custhelp.com/app/answers/detail/a_id/2132/~/what-is-cuda%3F) capable NVIDIA GPU with at least 8GB of VRAM; 30XX or better recommended.
 
 ```bash
 git clone https://github.com/dkackman/chiaSWARM.git
@@ -9,7 +9,7 @@ cd chiaSWARM
 
 From the repo root run `sh install.sh` on Linux or `install.ps1` on Windows. These scripts will create a virtual environment and install the swarm to it.
 
-It will ask for `sudo` privileges in order to get and install the correct python and dependencies.
+It will ask for `sudo` privileges on ubuntu in order to get and install the correct python and dependencies.
 
 ## Updating
 For updates, just make sure that you are not in the virtual environment by executing before running the install script.
@@ -32,7 +32,7 @@ python -m swarm.worker
 
 ## Windows
 
-If, when running the powershell script you see an erro about not being able to run scripts, you will need to enable powershell script execution with an [execution policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.3).
+If, when running the powershell script you see an error about not being able to run scripts, you will need to enable powershell script execution with an [execution policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.3).
 
 ```powershell
 # this part needs to be run as an adminstrator
