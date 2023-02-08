@@ -26,8 +26,7 @@ After that, updating and new installations follow the same steps. The `initializ
 ```bash
 sh install.sh
 . ./activate
-python -m swarm.initialize # only needed once
-python -m swarm.worker
+python -m swarm.initialize
 ```
 
 ## Windows
@@ -35,18 +34,25 @@ python -m swarm.worker
 If, when running the powershell script you see an error about not being able to run scripts, you will need to enable powershell script execution with an [execution policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.3).
 
 ```powershell
-# this part needs to be run as an adminstrator
+# this part needs to be run as an administrator
 Set-ExecutionPolicy Unrestricted
 ```
 
 ```powershell
 .\install.ps1
 venv\Scripts\activate
-python -m swarm.initialize # only needed once
-python -m swarm.worker
+python -m swarm.initialize
 ```
 
+## Rufnning the worker
+
 The `swarm.initialize` command will ask for your swarm access token and the swarm uri. The current swarm uri is <https://chiaswarm.ai>. It will also download all of the needed machine learning models which will take quite some time. It only needs to be run once.
+
+After the models are downloaded, start the worker
+
+```
+python -m swarm.worker
+```
 
 ## Docker
 
