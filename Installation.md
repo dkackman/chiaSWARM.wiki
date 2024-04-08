@@ -44,7 +44,7 @@ venv\Scripts\activate
 python -m swarm.initialize
 ```
 
-## Rufnning the worker
+## Running the worker
 
 The `swarm.initialize` command will ask for your swarm access token and the swarm uri. The current swarm uri is <https://chiaswarm.ai>. It will also download all of the needed machine learning models which will take quite some time. It only needs to be run once.
 
